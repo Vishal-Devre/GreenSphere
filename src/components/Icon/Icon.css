@@ -1,0 +1,59 @@
+.icon {
+  display: inline-block;
+  vertical-align: middle;
+  fill: currentColor;
+}
+
+/* Specific icon styles */
+.icon-leaf {
+  color: #10b981;
+}
+
+.icon-earth {
+  color: #3b82f6;
+}
+
+.icon-recycle {
+  color: #10b981;
+}
+
+.icon-energy {
+  color: #f59e0b;
+}
+
+.icon-water {
+  color: #60a5fa;
+}
+
+.icon-tree {
+  color: #22c55e;
+}
+
+/* Animation for interactive icons */
+.icon-clickable {
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.icon-clickable:hover {
+  transform: scale(1.1);
+}
+
+.icon-spin {
+  animation: icon-spin 2s linear infinite;
+}
+
+@keyframes icon-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon-spin {
+    animation: none;
+  }
+  
+  .icon-clickable:hover {
+    transform: none;
+  }
+}

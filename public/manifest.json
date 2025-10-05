@@ -1,0 +1,19 @@
+{
+  "name": "GreenSphere - Environmental Sustainability",
+  "short_name": "GreenSphere",
+  "description": "Cultivating a sustainable future through education and action",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/leaf.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "environment", "lifestyle"]
+}

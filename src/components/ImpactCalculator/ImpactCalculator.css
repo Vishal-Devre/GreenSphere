@@ -1,0 +1,121 @@
+.impact-calculator {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.calculator-card {
+  padding: 2rem;
+}
+
+.calculator-description {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.calculator-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+.calculate-btn {
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+}
+
+.calculator-result {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.result-main {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.footprint-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--accent-primary);
+  margin-bottom: 0.5rem;
+}
+
+.footprint-category {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.5px;
+}
+
+.footprint-category.low {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.footprint-category.average {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.footprint-category.high {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.result-tips h4 {
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.result-tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.result-tips li {
+  padding: 0.5rem 0;
+  color: var(--text-secondary);
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.result-tips li::before {
+  content: '🌱';
+  position: absolute;
+  left: 0;
+}
